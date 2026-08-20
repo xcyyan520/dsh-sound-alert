@@ -1,0 +1,4 @@
+# dsh-sound-alert bundle patch: 注册声音提示插件行
+- insert:
+    - id: dsh-sound-alert
+      name: '@dsh-external/dsh-sound-alert'
